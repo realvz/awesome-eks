@@ -101,6 +101,7 @@ Amazon EKS runs up-to-date versions of the open-source Kubernetes software, so y
 * [Calico network policy engine for Kubernetes](https://docs.aws.amazon.com/eks/latest/userguide/calico.html)
 * [Cluster VPC considerations](https://docs.aws.amazon.com/eks/latest/userguide/network_reqs.html)
 * [ksniff](https://github.com/eldadru/ksniff) - Kubectl plugin to ease sniffing on kubernetes pods using tcpdump and wireshark
+* [Kubernetes IP Calculator](https://jhooq.com/tools/kubernetes-ip-calculator/) - Browser calculator for EKS IP planning: max pods per node (ENI formula, prefix delegation), VPC addresses per node and subnet size per zone
 
 
 ## Compliance
